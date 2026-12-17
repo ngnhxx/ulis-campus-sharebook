@@ -62,9 +62,9 @@
 `),`
 `),`
 `,n("div",{class:"zoom",style:"position:relative;border-radius:32px;overflow:hidden;aspect-ratio:16/9;background:#0F1A44;box-shadow:0 30px 70px rgba(30,50,140,0.22)"},`
-`,o(e,"embedOk")?n(u,null,n("iframe",{src:"https://www.youtube.com/embed/bxWzkWAm2WM?rel=0&modestbranding=1",title:"Video giới thiệu ULIS Campus Sharebook",loading:"lazy",allow:"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share",allowfullscreen:!0,referrerpolicy:"strict-origin-when-cross-origin",style:"position:absolute;inset:0;width:100%;height:100%;border:0"})):null,`
+`,o(e,"embedOk")?n(u,null,n("iframe",{src:"https://www.youtube.com/embed/uHYVfGr_Q5g?rel=0&modestbranding=1",title:"Video giới thiệu ULIS Campus Sharebook",loading:"lazy",allow:"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share",allowfullscreen:!0,referrerpolicy:"strict-origin-when-cross-origin",style:"position:absolute;inset:0;width:100%;height:100%;border:0"})):null,`
 `,o(e,"embedBlocked")?n(u,null,`
-`,n("a",{href:"https://www.youtube.com/watch?v=bxWzkWAm2WM",target:"_blank",rel:"noopener","aria-label":"Xem video trên YouTube",style:"position:absolute;inset:0;color:#fff;text-decoration:none"},`
+`,n("a",{href:"https://www.youtube.com/watch?v=uHYVfGr_Q5g",target:"_blank",rel:"noopener","aria-label":"Xem video trên YouTube",style:"position:absolute;inset:0;color:#fff;text-decoration:none"},`
 `,n("img",{src:"assets/faa571ae7e49ea7d7b0a38fd4c4f6c56.jpg",alt:"",style:"position:absolute;inset:0;width:100%;height:100%;object-fit:cover"}),`
 `,n("span",{style:"position:absolute;inset:0;background:linear-gradient(135deg,rgba(15,26,68,0.6),rgba(47,85,228,0.45))"}),`
 `,n("span",{style:"position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:24px"},`
