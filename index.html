@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ULIS Campus Sharebook | Chia sẻ tri thức, tiếp sức mùa thi</title>
+<meta name="description" content="ULIS Campus Sharebook: thư viện tài liệu học tập do sinh viên ULIS cùng nhau chia sẻ và kiểm duyệt. Chia sẻ tri thức, tiếp sức mùa thi.">
+<meta property="og:title" content="ULIS Campus Sharebook">
+<meta property="og:description" content="Chia sẻ tri thức, tiếp sức mùa thi.">
+<meta property="og:image" content="assets/d840a3550c89d07c8c34947c3cbb168d.png">
+<link rel="icon" href="assets/d840a3550c89d07c8c34947c3cbb168d.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300..900&amp;family=Plus+Jakarta+Sans:wght@300..800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#F3F6FF}
+a{color:#2F55E4;text-decoration:none}a:hover{color:#1E3CB0}
+*{box-sizing:border-box}
+::selection{background:#BCD0FF;color:#0F1A44}
+.hl{background:linear-gradient(90deg,#2F55E4,#6F8CFF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.glass{background:rgba(255,255,255,0.55);backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);border:1px solid rgba(255,255,255,0.85);box-shadow:0 20px 50px rgba(30,50,140,0.10),inset 0 1px 0 rgba(255,255,255,0.9)}
+.blob{position:absolute;border-radius:42% 58% 63% 37%/41% 44% 56% 59%;filter:blur(64px);opacity:.55;animation:morph 16s ease-in-out infinite alternate;pointer-events:none}
+@keyframes morph{0%{border-radius:42% 58% 63% 37%/41% 44% 56% 59%;transform:translate(0,0) rotate(0)}50%{border-radius:63% 37% 38% 62%/55% 61% 39% 45%;transform:translate(40px,-30px) rotate(20deg)}100%{border-radius:35% 65% 52% 48%/38% 42% 58% 62%;transform:translate(-30px,25px) rotate(-12deg)}}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marq{animation:marq 40s linear infinite}.marq:hover{animation-play-state:paused}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.floaty{animation:floaty 6s ease-in-out infinite}
+@keyframes tick{0%{transform:rotateX(0)}45%{transform:rotateX(-90deg)}55%{transform:rotateX(90deg)}100%{transform:rotateX(0)}}
+.flip{animation:tick 1s ease-in-out infinite}
+.rv{transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1),filter .9s cubic-bezier(.2,.8,.2,1)}
+.rv.lift{transition:opacity .9s cubic-bezier(.2,.8,.2,1),filter .9s cubic-bezier(.2,.8,.2,1),transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.rv-pre{opacity:0;filter:blur(8px);transform:translateY(46px) scale(.97)}
+.rv-pre.fl{transform:translateX(-80px) scale(.97)}.rv-pre.fr{transform:translateX(80px) scale(.97)}.rv-pre.fz{transform:scale(.84)}
+.navlink{transition:background .3s,color .3s,box-shadow .3s,transform .3s}
+.navlink:hover{background:rgba(47,85,228,0.10)}
+@keyframes pop{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:none}}
+.pop{animation:pop .35s cubic-bezier(.2,.8,.2,1) both}
+@keyframes dots{0%,80%,100%{opacity:.25}40%{opacity:1}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes navin{from{max-width:1200px;box-shadow:0 20px 50px rgba(30,50,140,0.10)}to{max-width:1080px;box-shadow:0 14px 40px rgba(30,50,140,0.22)}}
+.navbar{animation:navin linear both;animation-timeline:scroll(root);animation-range:0 240px}
+b{font-weight:600}
+.progress{animation:grow linear both;animation-timeline:scroll(root);transform-origin:left}
+.lift{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}.lift:hover{transform:translateY(-8px) rotateX(3deg);box-shadow:0 30px 60px rgba(30,50,140,0.18)}
+.zoom img{transition:transform .6s cubic-bezier(.2,.8,.2,1)}.zoom:hover img{transform:scale(1.07)}
+.shine{position:relative;overflow:hidden}.shine::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,0.55),transparent);transform:skewX(-20deg);animation:sweep 3.2s ease-in-out infinite}
+@keyframes sweep{0%,60%{left:-60%}100%{left:130%}}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fade{animation:fade .5s ease both}
+@keyframes conf{0%{transform:translateY(-20px) rotate(0);opacity:1}100%{transform:translateY(520px) rotate(540deg);opacity:0}}
+.conf{position:absolute;top:0;width:10px;height:14px;border-radius:3px;animation:conf 2.4s cubic-bezier(.2,.6,.4,1) forwards}
+</style>
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* điện thoại và máy tính bảng nhỏ */
+@media (max-width:760px){
+  #home h1{font-size:42px!important}
+  #home p:first-of-type{font-size:21px!important}
+  h2{font-size:32px!important;line-height:1.15!important}
+  h3{font-size:26px!important}
+  section{padding-left:16px!important;padding-right:16px!important}
+  header.navwrap{padding:8px 10px!important}
+  header .navbar{border-radius:22px!important;padding:8px 10px!important;gap:6px 10px!important}
+  header .navbar>a:first-child span{font-size:14px!important}
+  header .navbar>a.shine{padding:9px 14px!important;font-size:13px!important}
+  header nav{order:3;width:100%;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  header nav::-webkit-scrollbar{display:none}
+  header nav a{white-space:nowrap;padding:7px 12px!important}
+}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<noscript>Trang cần bật JavaScript để hiển thị.</noscript>
+<script src="app.js"></script>
+</body>
+</html>
